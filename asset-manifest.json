@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Coding-cha-35/static/css/main.e6c13ad2.css",
+    "main.js": "/Coding-cha-35/static/js/main.3cd81b95.js",
+    "static/js/453.cc0b5bca.chunk.js": "/Coding-cha-35/static/js/453.cc0b5bca.chunk.js",
+    "index.html": "/Coding-cha-35/index.html",
+    "main.e6c13ad2.css.map": "/Coding-cha-35/static/css/main.e6c13ad2.css.map",
+    "main.3cd81b95.js.map": "/Coding-cha-35/static/js/main.3cd81b95.js.map",
+    "453.cc0b5bca.chunk.js.map": "/Coding-cha-35/static/js/453.cc0b5bca.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.3cd81b95.js"
+  ]
+}
